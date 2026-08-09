@@ -59,6 +59,14 @@ redirect_from:
     .project-card:hover {
         box-shadow: 0 8px 16px rgba(0,0,0,0.1);
     }
+    .project-logo {
+        width: 110px;
+        height: 78px;
+        margin-right: 18px;
+        border-radius: 8px;
+        object-fit: contain;
+        flex: 0 0 auto;
+    }
 </style>
 
 <html>
@@ -113,7 +121,7 @@ Projects
 --------
 <div class="project-card">
   <div style="display: flex; align-items: center; padding: 10px;">
-    <img src="images/openmanus.png" alt="OpenManus" width="200" height="100" style="margin-right: 20px; border-radius: 8px; object-fit: cover;">
+    <img src="images/openmanus.png" alt="OpenManus" class="project-logo">
     <div>
         <strong>OpenManus' Contributor</strong><br>
         Contributed to OpenManus, an open-source general-purpose agent framework. The project has garnered <strong>55k+ GitHub stars</strong>.<br>
@@ -139,6 +147,14 @@ Experience
           <strong>ByteDance Seed</strong><br>
           2024 - 2025<br>
           AI Search Algorithm Intern at <a href="https://seed.bytedance.com/en/"><em>豆包大模型</em></a>
+      </div>
+  </div>
+
+  <div class="experience-card">
+      <img src="images/minimax.png" alt="MiniMax logo" class="experience-logo">
+      <div class="experience-info">
+          <strong>MiniMax</strong><br>
+          General Model Post-Training Intern
       </div>
   </div>
 

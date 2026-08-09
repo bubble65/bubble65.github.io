@@ -3,9 +3,8 @@
 {% assign publication = include.publication %}
 {% assign image = publication.image | default: publication.header.teaser %}
 {% assign title = publication.title | markdownify | remove: "<p>" | remove: "</p>" %}
-{% assign highlighted_authors = publication.authors | replace: "Jiahao Zhao", "<strong>Jiahao Zhao</strong>" %}
+{% assign highlighted_authors = publication.authors | replace: "Jiahao Zhao", "<strong>Jiahao Zhao</strong>" | replace: "jiahao zhao", "<strong>jiahao zhao</strong>" %}
 {% assign arxiv_url = publication.arxiv | default: publication.paperurl %}
-{% assign pub_venue = publication.pub_venue | default: publication.venue %}
 
 <article class="publication-card">
   <a class="publication-card__image" href="{{ base_path }}{{ publication.url }}" aria-label="{{ publication.title | escape }}">
@@ -29,14 +28,6 @@
 
     {% if publication.authors %}
       <p class="publication-card__authors">{{ highlighted_authors }}</p>
-    {% endif %}
-
-    {% if pub_venue or publication.status %}
-      <p class="publication-card__venue">
-        {% if pub_venue %}<strong>{{ pub_venue }}</strong>{% endif %}
-        {% if pub_venue and publication.status %}<span aria-hidden="true"> · </span>{% endif %}
-        {% if publication.status %}<span>{{ publication.status }}</span>{% endif %}
-      </p>
     {% endif %}
 
     {% if arxiv_url or publication.github %}

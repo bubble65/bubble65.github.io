@@ -113,6 +113,29 @@ I work at [IIR-Lab](http://www.thuir.cn/) at Renmin University of China. Previou
 - *Awarded **National Scholarship** for 2023–2024 and 2024–2025 🏅* -->
 
 
+Experience
+--------------
+<div class="experience-container">
+
+  <div class="experience-card">
+      <img src="images/bytedance.png" alt="ByteDance logo" class="experience-logo">
+      <div class="experience-info">
+          <strong>ByteDance Seed</strong><br>
+          Seed-Application-AI-Search Intern
+      </div>
+  </div>
+
+  <div class="experience-card">
+      <img src="images/minimax.png" alt="MiniMax logo" class="experience-logo">
+      <div class="experience-info">
+          <strong>MiniMax</strong><br>
+          General Model Post-Training Intern
+      </div>
+  </div>
+
+</div>
+
+
 {% assign homepage_publications = site.publications | sort: "date" | reverse %}
 
 {% include publication-list.html publications=homepage_publications %}
@@ -130,48 +153,8 @@ Projects
   </div>
 </div>
 
-Experience
---------------
-<div class="experience-container">
-
-  <div class="experience-card">
-      <img src="images/IIRLAB.png" alt="IIR logo" class="experience-logo">
-      <div class="experience-info">
-          <strong>A member of IIR-Lab, Renmin University of China</strong><br>
-      </div>
-  </div>
-
-  <div class="experience-card">
-      <img src="images/bytedance.png" alt="ByteDance logo" class="experience-logo">
-      <div class="experience-info">
-          <strong>ByteDance Seed</strong><br>
-          2024 - 2025<br>
-          AI Search Algorithm Intern at <a href="https://seed.bytedance.com/en/"><em>豆包大模型</em></a>
-      </div>
-  </div>
-
-  <div class="experience-card">
-      <img src="images/minimax.png" alt="MiniMax logo" class="experience-logo">
-      <div class="experience-info">
-          <strong>MiniMax</strong><br>
-          General Model Post-Training Intern
-      </div>
-  </div>
-
-  <div class="experience-card">
-      <img src="images/THU.png" alt="Tsinghua logo" class="experience-logo">
-      <div class="experience-info">
-          <strong>Tsinghua University</strong><br>
-          2024.10 - 2025.4<br>
-          Research Intern at <a href="http://www.thuir.cn/"><em>THUIR Lab</em></a>
-      </div>
-  </div>
-
-</div>
-
 Awards
 --------
 - **Outstanding Winner + COMAP Scholarship**, MCM 2024 (Rank 4 / 18,525 teams, $10,000)
 - **National Scholarship**, Renmin University of China, 2024–2025
 - **National Scholarship**, Renmin University of China, 2023–2024
----

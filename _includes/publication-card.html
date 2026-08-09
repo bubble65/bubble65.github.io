@@ -1,0 +1,28 @@
+{% include base_path %}
+
+{% assign publication = include.publication %}
+{% assign image = publication.image | default: publication.header.teaser %}
+{% assign title = publication.title | markdownify | remove: "<p>" | remove: "</p>" %}
+
+<article class="publication-card">
+  <a class="publication-card__image" href="{{ base_path }}{{ publication.url }}" aria-label="{{ publication.title | escape }}">
+    {% if image %}
+      <img
+        src="{% if image contains '://' %}{{ image }}{% else %}{{ image | prepend: '/images/' | prepend: base_path }}{% endif %}"
+        alt="{{ publication.image_alt | default: publication.title | escape }}"
+      >
+    {% else %}
+      <span class="publication-card__image-placeholder">Image</span>
+    {% endif %}
+  </a>
+
+  <div class="publication-card__content">
+    <h2 class="publication-card__title">
+      <a href="{{ base_path }}{{ publication.url }}">{{ title }}</a>
+    </h2>
+
+    {% if publication.authors %}
+      <p class="publication-card__authors">{{ publication.authors }}</p>
+    {% endif %}
+  </div>
+</article>

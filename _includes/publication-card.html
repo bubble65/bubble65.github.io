@@ -3,7 +3,7 @@
 {% assign publication = include.publication %}
 {% assign image = publication.image | default: publication.header.teaser %}
 {% assign title = publication.title | markdownify | remove: "<p>" | remove: "</p>" %}
-{% assign highlighted_authors = publication.authors | replace: "Jiahao Zhao", "<strong>Jiahao Zhao</strong>" | replace: "jiahao zhao", "<strong>jiahao zhao</strong>" %}
+{% assign highlighted_authors = publication.authors | replace: "Jiahao Zhao", '<strong style="color: #000; font-weight: 700;">Jiahao Zhao</strong>' | replace: "jiahao zhao", '<strong style="color: #000; font-weight: 700;">jiahao zhao</strong>' %}
 {% assign arxiv_url = publication.arxiv | default: publication.paperurl %}
 
 <article class="publication-card">
@@ -21,9 +21,9 @@
   <div class="publication-card__content">
     <h2 class="publication-card__title">
       {% if publication.label %}
-        <span class="publication-card__label">[{{ publication.label }}]</span>
+        <span class="publication-card__label" style="color: #5b8dd9; font-weight: 700;">[{{ publication.label }}]</span>
       {% endif %}
-      <a href="{{ base_path }}{{ publication.url }}">{{ title }}</a>
+      <a href="{{ base_path }}{{ publication.url }}" style="color: #000;">{{ title }}</a>
     </h2>
 
     {% if publication.authors %}

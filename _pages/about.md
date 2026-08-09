@@ -105,8 +105,6 @@ I work at [IIR-Lab](http://www.thuir.cn/) at Renmin University of China. Previou
 - *Awarded **National Scholarship** for 2023–2024 and 2024–2025 🏅* -->
 
 
-Publications
-------------
 {% assign homepage_publications = site.publications | sort: "date" | reverse %}
 
 {% include publication-list.html publications=homepage_publications %}

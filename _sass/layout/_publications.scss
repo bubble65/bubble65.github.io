@@ -2,13 +2,13 @@
   display: flex;
   flex-direction: column;
   gap: 1.35rem;
-  margin-top: 1.1rem;
+  margin-top: 1.2rem;
 }
 
 .publication-group__title {
   margin: 0 0 0.75rem;
   color: var(--global-text-color);
-  font-size: 0.95rem;
+  font-size: 1rem;
   font-weight: 700;
   line-height: 1.3;
 }
@@ -64,11 +64,7 @@
   line-height: 1.3;
 }
 
-.publication-card__title a {
-  color: var(--global-text-color);
-}
-
-.publication-card__title a:hover {
+.publication-card__title-text {
   color: var(--global-text-color);
 }
 

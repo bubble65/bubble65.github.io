@@ -1,0 +1,18 @@
+{% assign publications = include.publications %}
+{% assign publication_categories = "Post-Training|IR" | split: "|" %}
+
+<div class="publication-groups">
+  {% for category in publication_categories %}
+    {% assign category_publications = publications | where: "pub_category", category %}
+    {% if category_publications.size > 0 %}
+      <section class="publication-group">
+        <h2 class="publication-group__title">{{ category }}</h2>
+        <div class="publication-list">
+          {% for publication in category_publications %}
+            {% include publication-card.html publication=publication %}
+          {% endfor %}
+        </div>
+      </section>
+    {% endif %}
+  {% endfor %}
+</div>

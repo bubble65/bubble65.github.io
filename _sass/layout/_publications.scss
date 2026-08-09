@@ -1,8 +1,23 @@
+.publication-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  margin-top: 1.1rem;
+}
+
+.publication-group__title {
+  margin: 0 0 0.75rem;
+  color: var(--global-text-color);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
 .publication-list {
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
-  margin-top: 1.5rem;
+  gap: 1rem;
+  margin-top: 0;
 }
 
 .publication-card {
@@ -45,16 +60,16 @@
 
 .publication-card__title {
   margin: 0 0 0.35rem;
-  font-size: 1.05rem;
+  font-size: 0.94rem;
   line-height: 1.3;
 }
 
 .publication-card__title a {
-  color: #000;
+  color: var(--global-text-color);
 }
 
 .publication-card__title a:hover {
-  color: #000;
+  color: var(--global-text-color);
 }
 
 .publication-card__title .publication-card__label {
@@ -65,12 +80,13 @@
 .publication-card__authors {
   margin: 0;
   color: var(--global-text-color-light);
-  font-size: 0.9rem;
+  font-size: 0.82rem;
   line-height: 1.45;
 }
 
+.publication-card__author-highlight,
 .publication-card__authors strong {
-  color: #000;
+  color: var(--global-text-color);
   font-weight: 700;
 }
 
@@ -88,13 +104,13 @@
   padding: 0.18rem 0.5rem;
   border: 1px solid var(--global-border-color);
   border-radius: 999px;
-  font-size: 0.82rem;
+  font-size: 0.76rem;
   line-height: 1.4;
   text-decoration: none;
 }
 
 .publication-card__link i {
-  font-size: 0.82rem;
+  font-size: 0.76rem;
 }
 
 @media (max-width: 600px) {

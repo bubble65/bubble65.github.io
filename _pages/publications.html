@@ -13,9 +13,4 @@ author_profile: true
 
 {% assign publications = site.publications | sort: "date" | reverse %}
 
-<div class="publication-list">
-  {% for publication in publications %}
-    {% include publication-card.html publication=publication %}
-  {% endfor %}
-</div>
-
+{% include publication-list.html publications=publications %}

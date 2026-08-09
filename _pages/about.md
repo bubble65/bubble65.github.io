@@ -109,11 +109,7 @@ Publications
 ------------
 {% assign homepage_publications = site.publications | sort: "date" | reverse %}
 
-<div class="publication-list publication-list--home">
-  {% for publication in homepage_publications %}
-    {% include publication-card.html publication=publication %}
-  {% endfor %}
-</div>
+{% include publication-list.html publications=homepage_publications %}
 
 Projects
 --------

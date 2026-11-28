@@ -3,7 +3,8 @@
 {% assign publication = include.publication %}
 {% assign image = publication.image | default: publication.header.teaser %}
 {% assign title = publication.title | markdownify | remove: "<p>" | remove: "</p>" %}
-{% assign highlighted_authors = publication.authors | replace: "Jiahao Zhao", '<strong class="publication-card__author-highlight" style="color: var(--global-text-color) !important; font-weight: 700;">Jiahao Zhao</strong>' | replace: "jiahao zhao", '<strong class="publication-card__author-highlight" style="color: var(--global-text-color) !important; font-weight: 700;">jiahao zhao</strong>' %}
+{% assign display_authors = publication.display_authors | default: publication.authors %}
+{% assign highlighted_authors = display_authors | replace: "Jiahao Zhao", '<strong class="publication-card__author-highlight" style="color: var(--global-text-color) !important; font-weight: 700;">Jiahao Zhao</strong>' | replace: "jiahao zhao", '<strong class="publication-card__author-highlight" style="color: var(--global-text-color) !important; font-weight: 700;">jiahao zhao</strong>' %}
 {% assign arxiv_url = publication.arxiv | default: publication.paperurl %}
 {% assign publication_url = arxiv_url | default: publication.github %}
 
@@ -21,15 +22,15 @@
   </a>
 
   <div class="publication-card__content">
-    <h3 class="publication-card__title">
+    <h4 class="publication-card__title">
       {% if publication.label %}
         <span class="publication-card__label" style="color: #5b8dd9 !important; font-weight: 700;">[{{ publication.label }}]</span>
       {% endif %}
       <a class="publication-card__title-text" href="{{ publication_url }}" target="_blank" rel="noopener noreferrer">{{ title }}</a>
-    </h3>
+    </h4>
 
     {% if publication.authors %}
-      <p class="publication-card__authors">{{ highlighted_authors }}</p>
+      <p class="publication-card__authors" title="{{ publication.authors | escape }}">{{ highlighted_authors }}</p>
     {% endif %}
 
     {% if arxiv_url or publication.github %}

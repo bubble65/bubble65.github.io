@@ -6,6 +6,10 @@ main:
     url: /#news
   - title: "Publication"
     url: /#publication
+  - title: "Experience"
+    url: /#experience
+  - title: "Awards"
+    url: /#awards
   - title: "Talks"
     url: /#talks
   - title: "Projects"

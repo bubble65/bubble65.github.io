@@ -60,7 +60,7 @@ body.homepage {
 
     li {
       display: grid;
-      grid-template-columns: 90px minmax(0, 1fr);
+      grid-template-columns: 115px minmax(0, 1fr);
       gap: 16px;
       margin-bottom: 12px;
     }
@@ -68,6 +68,7 @@ body.homepage {
     time {
       color: var(--global-text-color);
       font-variant-numeric: tabular-nums;
+      white-space: nowrap;
     }
   }
 
@@ -136,24 +137,20 @@ body.homepage {
     border-radius: 8px;
   }
 
-  .project-mark {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    min-height: 90px;
-    padding: 8px;
-    border-radius: 8px;
-    background: var(--global-code-background-color);
-    font-family: Georgia, serif;
-    font-size: 30px;
-    letter-spacing: 0.04em;
+  .project-card--featured {
+    grid-template-columns: minmax(160px, 28%) minmax(0, 1fr);
+  }
 
-    span {
-      margin-top: 6px;
-      font-family: Verdana, sans-serif;
-      font-size: 8px;
-      letter-spacing: 0;
+  .project-cover {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  @media (max-width: 600px) {
+    .project-card--featured {
+      grid-template-columns: 1fr;
     }
   }
 
@@ -165,10 +162,6 @@ body.homepage {
 
     .project-card {
       grid-template-columns: 1fr;
-    }
-
-    .project-mark {
-      width: 110px;
     }
   }
 }

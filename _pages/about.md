@@ -12,13 +12,30 @@ redirect_from:
 ## Information
 {: #information .home-section tabindex="-1" }
 
-I am **Jiahao Zhao**, an undergraduate (2022–2026) at [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), **Renmin University of China**. My research interests span **Information Retrieval** and **LLM Post-Training**.
+I am **Jiahao Zhao**. I received my bachelor’s degree (2022–2026) from [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), **Renmin University of China**. My research interests span **Information Retrieval** and **LLM Post-Training**.
 
 I work at [IIR-Lab](http://www.thuir.cn/) at Renmin University of China. Previously, I interned at [ByteDance Seed](https://seed.bytedance.com/en/) as an AI Search Algorithm Intern.
 
 📮 Feel free to reach out: [{{ site.author.email }}](mailto:{{ site.author.email }}) · [Google Scholar]({{ site.author.googlescholar }})
 
-### Experience
+## News
+{: #news .home-section tabindex="-1" }
+
+<ul class="news-list">
+  <li><time datetime="2026-11-28">Nov 28, 2026</time><span>We released <a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">Robots’ Last Exam</a>: realistic challenges for physical intelligence.</span></li>
+  <li><time datetime="2026-10-19">Oct 19, 2026</time><span><a href="https://www.minimax.io/blog/minimax-m31f" target="_blank" rel="noopener noreferrer">MiniMax M3.1 Flash</a> was released. I contributed RL for business-simulation tasks, including YC-Bench and CEO-Bench, as well as Toolathlon SFT data.</span></li>
+  <li><time datetime="2026-07-01">Jul 1, 2026</time><span>I graduated from Renmin University of China with my bachelor’s degree!</span></li>
+  <li><time datetime="2026-04-03">Apr 3, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2602.07035" target="_blank" rel="noopener noreferrer">DLLM-Searcher</a> was accepted to <strong>SIGIR 2026</strong>.</span></li>
+</ul>
+
+## Publication
+{: #publication .home-section tabindex="-1" }
+
+{% assign homepage_publications = site.publications | sort: "date" | reverse %}
+{% include publication-list.html publications=homepage_publications hide_title=true %}
+
+## Experience
+{: #experience .home-section tabindex="-1" }
 
 <div class="experience-container">
   <div class="experience-card">
@@ -31,26 +48,14 @@ I work at [IIR-Lab](http://www.thuir.cn/) at Renmin University of China. Previou
   </div>
 </div>
 
-### Awards
+## Awards
+{: #awards .home-section tabindex="-1" }
 
+- **Sa Shixuan Elite Scholarship — Special Prize (萨师煊精英基金奖学金特等奖)**, Renmin University of China, 2026 (**RMB 20,000**)
+- **Micro Trading Scholarship — Special Prize (微观博易特等奖学金)**, Renmin University of China, 2026 (**RMB 10,000**)
 - **Outstanding Winner + COMAP Scholarship**, MCM 2024 (Rank 4 / 18,525 teams, $10,000)
 - **National Scholarship**, Renmin University of China, 2024–2025
 - **National Scholarship**, Renmin University of China, 2023–2024
-
-## News
-{: #news .home-section tabindex="-1" }
-
-<ul class="news-list">
-  <li><time datetime="2026-11">Nov 2026</time><span>New paper: <a href="https://arxiv.org/abs/2611.01560" target="_blank" rel="noopener noreferrer">Democratizing Robot-Use Agents: A Unified Harness with Open Models</a>.</span></li>
-  <li><time datetime="2026-04">Apr 2026</time><span>New paper: <a href="https://arxiv.org/abs/2604.08690" target="_blank" rel="noopener noreferrer">Skip-Connected Policy Optimization for Implicit Advantage</a>.</span></li>
-  <li><time datetime="2026-03-12">Mar 2026</time><span>Gave a <a href="https://event.baai.ac.cn/activities/1014" target="_blank" rel="noopener noreferrer">BAAI TALK on DLLM-Searcher</a> and parallel reasoning–action for efficient search agents.</span></li>
-</ul>
-
-## Publication
-{: #publication .home-section tabindex="-1" }
-
-{% assign homepage_publications = site.publications | sort: "date" | reverse %}
-{% include publication-list.html publications=homepage_publications hide_title=true %}
 
 ## Talks
 {: #talks .home-section tabindex="-1" }
@@ -69,8 +74,8 @@ I work at [IIR-Lab](http://www.thuir.cn/) at Renmin University of China. Previou
 ## Projects
 {: #projects .home-section tabindex="-1" }
 
-<article class="project-card">
-  <a class="project-mark" href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer" aria-label="Robots’ Last Exam website">RLE<span>Robots’ Last Exam</span></a>
+<article class="project-card project-card--featured">
+  <a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer" aria-label="Robots’ Last Exam website"><img src="{{ '/images/robots-last-exam.png' | relative_url }}" alt="A robot working at a café counter in Robots’ Last Exam" class="project-cover" width="1076" height="710" loading="lazy"></a>
   <div class="project-card__content">
     <h3><a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">Robots’ Last Exam</a></h3>
     <p>Realistic challenges for physical intelligence, with interactive environments and long-horizon tasks grounded in real workplace procedures.</p>

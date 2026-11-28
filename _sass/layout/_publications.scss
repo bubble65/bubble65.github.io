@@ -5,12 +5,34 @@
   margin-top: 1.2rem;
 }
 
+.publication-group--robo-agent {
+  --publication-group-accent: #7e9fcf;
+  --publication-group-tint: rgba(91, 141, 217, 0.08);
+}
+
+.publication-group--search-agent {
+  --publication-group-accent: #79a899;
+  --publication-group-tint: rgba(75, 158, 131, 0.09);
+}
+
+.publication-group--information-retrieval {
+  --publication-group-accent: #c39c62;
+  --publication-group-tint: rgba(198, 153, 76, 0.09);
+}
+
+.publication-group--rl-algorithms {
+  --publication-group-accent: #9e89bc;
+  --publication-group-tint: rgba(147, 110, 190, 0.09);
+}
+
 .publication-group__title {
   display: inline-block;
   margin: 0 0 0.9rem;
   padding: 0.35rem 0.65rem;
-  border: 1px solid var(--global-border-color);
+  border: 1.5px solid var(--publication-group-accent, var(--global-border-color));
+  border-left-width: 4px;
   border-radius: 6px;
+  background: var(--publication-group-tint, transparent);
   color: var(--global-text-color);
   font-size: 1rem;
   font-weight: 700;

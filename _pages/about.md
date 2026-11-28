@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-## Information
+## <i class="fas fa-fw fa-user home-section__icon" aria-hidden="true"></i> Information
 {: #information .home-section tabindex="-1" }
 
 I am **Jiahao Zhao**. I received my bachelor’s degree from the [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), **Renmin University of China**, where I studied from **2022 to 2026**. I began my **Ph.D. studies at the same school in 2026** and expect to graduate in **2031**. I work at the [IIR Lab](https://ruc-iir-lab.github.io/), advised by [Prof. Jun Xu](https://ruc-iir-lab.github.io/team/junxu_en). My senior labmate [Zhongxiang Sun](https://jeryi-sun.github.io/) has been patiently guiding my research. My research interests span **Information Retrieval** and **LLM Post-Training**.
@@ -16,7 +16,7 @@ I am **Jiahao Zhao**. I received my bachelor’s degree from the [Gaoling School
 
 <p class="home-contact"><span>Email</span><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
 
-## News
+## <i class="fas fa-fw fa-newspaper home-section__icon" aria-hidden="true"></i> News
 {: #news .home-section tabindex="-1" }
 
 <ul class="news-list">
@@ -26,13 +26,13 @@ I am **Jiahao Zhao**. I received my bachelor’s degree from the [Gaoling School
   <li><time datetime="2026-04-03">Apr 3, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2602.07035" target="_blank" rel="noopener noreferrer">DLLM-Searcher</a> was accepted to <strong>SIGIR 2026</strong>.</span></li>
 </ul>
 
-## Publication
+## <i class="fas fa-fw fa-file-lines home-section__icon" aria-hidden="true"></i> Publication
 {: #publication .home-section tabindex="-1" }
 
 {% assign homepage_publications = site.publications | sort: "date" | reverse %}
 {% include publication-list.html publications=homepage_publications hide_title=true %}
 
-## Experience
+## <i class="fas fa-fw fa-briefcase home-section__icon" aria-hidden="true"></i> Experience
 {: #experience .home-section tabindex="-1" }
 
 <div class="experience-container">
@@ -46,7 +46,7 @@ I am **Jiahao Zhao**. I received my bachelor’s degree from the [Gaoling School
   </div>
 </div>
 
-## Awards
+## <i class="fas fa-fw fa-trophy home-section__icon" aria-hidden="true"></i> Awards
 {: #awards .home-section tabindex="-1" }
 
 - **Sa Shixuan Elite Scholarship — Special Prize**, Renmin University of China, 2026 (**¥20,000**)
@@ -55,7 +55,7 @@ I am **Jiahao Zhao**. I received my bachelor’s degree from the [Gaoling School
 - **National Scholarship**, Renmin University of China, 2024–2025 (**¥10,000**)
 - **National Scholarship**, Renmin University of China, 2023–2024 (**¥10,000**)
 
-## Talks
+## <i class="fas fa-fw fa-microphone home-section__icon" aria-hidden="true"></i> Talks
 {: #talks .home-section tabindex="-1" }
 
 {% assign homepage_talks = site.talks | sort: "date" | reverse %}
@@ -69,7 +69,7 @@ I am **Jiahao Zhao**. I received my bachelor’s degree from the [Gaoling School
 </article>
 {% endfor %}
 
-## Projects
+## <i class="fas fa-fw fa-code home-section__icon" aria-hidden="true"></i> Projects
 {: #projects .home-section tabindex="-1" }
 
 <article class="project-card project-card--featured">

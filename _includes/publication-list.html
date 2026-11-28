@@ -5,7 +5,7 @@
   {% for group in site.data.publication_groups %}
     {% assign grouped_publications = publications | where: "pub_category", group.title %}
     {% if grouped_publications.size > 0 %}
-      <section class="publication-group" aria-labelledby="{{ group.id }}">
+      <section class="publication-group publication-group--{{ group.id }}" aria-labelledby="{{ group.id }}">
         <h3 class="publication-group__title" id="{{ group.id }}">{{ group.title }}</h3>
         <div class="publication-list">
           {% for publication in grouped_publications %}

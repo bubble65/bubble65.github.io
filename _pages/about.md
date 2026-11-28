@@ -12,9 +12,11 @@ redirect_from:
 ## Information
 {: #information .home-section tabindex="-1" }
 
-I am **Jiahao Zhao**. I received my bachelor’s degree (2022–2026) from [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), **Renmin University of China**. My research interests span **Information Retrieval** and **LLM Post-Training**.
+I am **Jiahao Zhao**. I received my bachelor’s degree from the [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), **Renmin University of China**, where I studied from **2022 to 2026**. I began my **Ph.D. studies at the same school in 2026** and expect to graduate in **2031**.
 
-I work at [IIR-Lab](http://www.thuir.cn/) at Renmin University of China. Previously, I interned at [ByteDance Seed](https://seed.bytedance.com/en/) as an AI Search Algorithm Intern.
+I work at the [IIR Lab](https://ruc-iir-lab.github.io/), advised by [Prof. Jun Xu](https://ruc-iir-lab.github.io/team/junxu_en). My senior labmate, [Zhongxiang Sun](https://jeryi-sun.github.io/), has been patiently guiding my research.
+
+My research interests span **Information Retrieval** and **LLM Post-Training**.
 
 📮 Feel free to reach out: [{{ site.author.email }}](mailto:{{ site.author.email }}) · [Google Scholar]({{ site.author.googlescholar }})
 

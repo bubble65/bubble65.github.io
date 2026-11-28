@@ -81,7 +81,7 @@ I work at the [IIR Lab](https://ruc-iir-lab.github.io/), advised by [Prof. Jun X
 <article class="project-card project-card--featured">
   <a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer" aria-label="Robots’ Last Exam website"><img src="{{ '/images/robots-last-exam.png' | relative_url }}" alt="A robot working at a café counter in Robots’ Last Exam" class="project-cover" width="1076" height="710" loading="lazy"></a>
   <div class="project-card__content">
-    <h3><a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">Robots’ Last Exam</a></h3>
+    <h3><a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">Robots’ Last Exam · Core Contributor</a></h3>
     <p>Realistic challenges for physical intelligence, with interactive environments and long-horizon tasks grounded in real workplace procedures.</p>
     <a class="publication-card__link" href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer"><i class="fas fa-link" aria-hidden="true"></i>Website</a>
   </div>

@@ -236,13 +236,53 @@
     display: block;
   }
 
-  button {
+  .author__links-toggle {
     margin-bottom: 0;
 
     @include breakpoint($large) {
       display: none;
     }
   }
+}
+
+.author__urls .author__copy {
+  display: block;
+  width: 100%;
+  margin: 0 0 5px;
+  padding: 2px 5px 2px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #5b8dd9;
+    outline-offset: 3px;
+  }
+}
+
+.author__copy-status {
+  display: block;
+  color: var(--global-text-color);
+  font-size: 0.85em;
+  line-height: 1.4;
+}
+
+.author__wechat-value[hidden] {
+  display: none;
+}
+
+.author__wechat-value:not([hidden]) {
+  max-width: 100%;
+  margin-top: 4px;
 }
 
 .author__urls {

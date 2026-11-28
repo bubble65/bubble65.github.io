@@ -7,8 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-<h1 class="main-heading">Hi! I'm bubble. Welcome to my Homepage!</h1>
-
 ## Information
 {: #information .home-section tabindex="-1" }
 

@@ -14,7 +14,7 @@
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
   <div class="author__urls-wrapper">
-    <button class="btn btn--inverse" type="button">Links</button>
+    <button class="btn btn--inverse author__links-toggle" type="button">Links</button>
     <ul class="author__urls social-icons">
       {% if author.googlescholar %}
         <li><a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar ai-fw icon-pad-right" aria-hidden="true"></i>Google Scholar</a></li>
@@ -26,7 +26,14 @@
         <li><a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-github icon-pad-right" aria-hidden="true"></i>GitHub</a></li>
       {% endif %}
       {% if author.xiaohongshu %}
-        <li><a href="{{ author.xiaohongshu }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-book-open icon-pad-right" aria-hidden="true"></i>小红书</a></li>
+        <li><a href="{{ author.xiaohongshu }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-book-open icon-pad-right" aria-hidden="true"></i>RedNote</a></li>
+      {% endif %}
+      {% if author.wechat %}
+        <li class="author__wechat">
+          <button class="author__copy" type="button" data-copy-text="{{ author.wechat | escape }}" aria-label="Copy WeChat ID {{ author.wechat | escape }}" title="Click to copy {{ author.wechat | escape }}"><i class="fab fa-fw fa-weixin icon-pad-right" aria-hidden="true"></i><span>WeChat</span></button>
+          <span class="author__copy-status" role="status" aria-live="polite"></span>
+          <input class="author__wechat-value" type="text" value="{{ author.wechat | escape }}" aria-label="WeChat ID" readonly hidden>
+        </li>
       {% endif %}
     </ul>
   </div>

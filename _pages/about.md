@@ -12,13 +12,10 @@ redirect_from:
 ## Information
 {: #information .home-section tabindex="-1" }
 
-I am **Jiahao Zhao**. I received my bachelor’s degree from the [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), **Renmin University of China**, where I studied from **2022 to 2026**. I began my **Ph.D. studies at the same school in 2026** and expect to graduate in **2031**.
+I am **Jiahao Zhao**. I received my bachelor’s degree from the [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), **Renmin University of China**, where I studied from **2022 to 2026**. I began my **Ph.D. studies at the same school in 2026** and expect to graduate in **2031**. I work at the [IIR Lab](https://ruc-iir-lab.github.io/), advised by [Prof. Jun Xu](https://ruc-iir-lab.github.io/team/junxu_en). My senior labmate [Zhongxiang Sun](https://jeryi-sun.github.io/) has been patiently guiding my research. My research interests span **Information Retrieval** and **LLM Post-Training**.
+{: .home-intro }
 
-I work at the [IIR Lab](https://ruc-iir-lab.github.io/), advised by [Prof. Jun Xu](https://ruc-iir-lab.github.io/team/junxu_en). My senior labmate, [Zhongxiang Sun](https://jeryi-sun.github.io/), has been patiently guiding my research.
-
-My research interests span **Information Retrieval** and **LLM Post-Training**.
-
-📮 Feel free to reach out: [{{ site.author.email }}](mailto:{{ site.author.email }}) · [Google Scholar]({{ site.author.googlescholar }})
+<p class="home-contact"><span>Email</span><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
 
 ## News
 {: #news .home-section tabindex="-1" }
@@ -53,11 +50,11 @@ My research interests span **Information Retrieval** and **LLM Post-Training**.
 ## Awards
 {: #awards .home-section tabindex="-1" }
 
-- **Sa Shixuan Elite Scholarship — Special Prize (萨师煊精英基金奖学金特等奖)**, Renmin University of China, 2026 (**RMB 20,000**)
-- **Micro Trading Scholarship — Special Prize (微观博易特等奖学金)**, Renmin University of China, 2026 (**RMB 10,000**)
+- **Sa Shixuan Elite Scholarship — Special Prize**, Renmin University of China, 2026 (**¥20,000**)
+- **Micro Trading Scholarship — Special Prize**, Renmin University of China, 2026 (**¥10,000**)
 - **Outstanding Winner + COMAP Scholarship**, MCM 2024 (Rank 4 / 18,525 teams, $10,000)
-- **National Scholarship**, Renmin University of China, 2024–2025
-- **National Scholarship**, Renmin University of China, 2023–2024
+- **National Scholarship**, Renmin University of China, 2024–2025 (**¥10,000**)
+- **National Scholarship**, Renmin University of China, 2023–2024 (**¥10,000**)
 
 ## Talks
 {: #talks .home-section tabindex="-1" }
@@ -67,7 +64,7 @@ My research interests span **Information Retrieval** and **LLM Post-Training**.
 <article class="talk-card">
   <p class="talk-card__meta"><time datetime="{{ talk.date | date: '%Y-%m-%d' }}">{{ talk.date | date: '%b %d, %Y' }}</time> · {{ talk.venue }}</p>
   <h3 class="talk-card__title"><a href="{{ talk.event_url }}" target="_blank" rel="noopener noreferrer">{{ talk.title }}</a></h3>
-  <p>{{ talk.subtitle }}</p>
+  {% if talk.subtitle %}<p>{{ talk.subtitle }}</p>{% endif %}
   <p>{{ talk.description }}</p>
   <a class="publication-card__link" href="{{ talk.event_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-play" aria-hidden="true"></i>Event &amp; Recording</a>
 </article>

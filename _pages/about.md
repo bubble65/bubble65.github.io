@@ -1,160 +1,88 @@
 ---
 permalink: /
 author_profile: true
-redirect_from: 
+homepage: true
+redirect_from:
   - /about/
   - /about.html
 ---
-<style>
-    .experience-card {
-        display: flex;
-        align-items: center;
-        background: #f9f9f9;
-        border-radius: 12px;
-        padding: 16px;
-        margin-bottom: 0px;
-        box-shadow: 0 4px 8px rgba(0,0,0,0.05);
-        transition: transform 0.3s, box-shadow 0.3s;
-    }
-    .experience-card:hover {
-        box-shadow: 0 8px 16px rgba(0,0,0,0.1);
-    }
-    .experience-logo {
-        width: 60px;
-        height: 60px;
-        margin-right: 20px;
-        border-radius: 8px;
-        object-fit: contain;
-    }
-    .experience-info {
-        font-family: "Segoe UI", sans-serif;
-    }
-    .experience-info strong {
-        font-size: 1.1em;
-    }
-    .experience-info a {
-        text-decoration: none;
-        color: #5b8dd9;
-    }
-    .experience-container {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        gap: 20px;
-    }
-    .experience-card {
-        box-sizing: border-box;
-    }
-    .project-card {
-        display: flex;
-        align-items: center;
-        padding: 3px;
-        border: 1.5px solid #ddd;
-        border-radius: 8px;
-        background: #fff;
-        box-sizing: border-box;
-        margin-bottom: 20px;
-        transition: transform 0.3s ease, box-shadow 0.3s ease;
-        color: #5f6368;
-    }
-    .project-card:hover {
-        box-shadow: 0 8px 16px rgba(0,0,0,0.1);
-    }
-    .project-logo {
-        width: 110px;
-        height: 78px;
-        margin-right: 18px;
-        border-radius: 8px;
-        object-fit: contain;
-        flex: 0 0 auto;
-    }
-</style>
 
-<html>
-<head>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
-        body {
-            background-color: #FFFFFF;
-            font-family: 'Arial Rounded MT Bold', 'Verdana', sans-serif;
-            font-size: 15px;
-        }
-        .main-heading {
-            font-family: 'Permanent Marker', cursive;
-            text-align: center;
-            color: #5b8dd9;
-        }
-        div.markdown-body a, a {
-            text-decoration: none !important;
-            color: #5b8dd9;
-            transition: all 0.3s ease;
-        }
-        div.markdown-body a:hover, a:hover {
-            color: #2255aa;
-            text-decoration: underline;
-        }
-    </style>
-</head>
-<body>
 <h1 class="main-heading">Hi! I'm bubble. Welcome to my Homepage!</h1>
-</body>
-</html>
 
-I am JiahaoZhao, an undergraduate (2022–2026) at [Gaoling School of Artificial Intelligence](http://ai.ruc.edu.cn/), **Renmin University of China**. My research interests span **Information Retrieval**, **LLM Post-Training**.
+## Information
+{: #information .home-section tabindex="-1" }
+
+I am **Jiahao Zhao**, an undergraduate (2022–2026) at [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), **Renmin University of China**. My research interests span **Information Retrieval** and **LLM Post-Training**.
 
 I work at [IIR-Lab](http://www.thuir.cn/) at Renmin University of China. Previously, I interned at [ByteDance Seed](https://seed.bytedance.com/en/) as an AI Search Algorithm Intern.
 
-📮 Feel free to reach out: [zhaojiahao2202@ruc.edu.cn](mailto:zhaojiahao2202@ruc.edu.cn) · [Google Scholar]()
+📮 Feel free to reach out: [{{ site.author.email }}](mailto:{{ site.author.email }}) · [Google Scholar]({{ site.author.googlescholar }})
 
-<!-- News
----------------
-- *[Paragon]() is accepted at **RecSys 2025** as **Spotlight Oral Presentation** 🔥*
-- *[R1-Searcher++]() is accepted at **EMNLP 2025** 🔥*
-- *Won **Outstanding Winner + COMAP Scholarship** (4/18525, $10,000) at MCM 2024 🏆*
-- *Awarded **National Scholarship** for 2023–2024 and 2024–2025 🏅* -->
+### Experience
 
-
-Experience
---------------
 <div class="experience-container">
-
   <div class="experience-card">
-      <img src="images/bytedance.png" alt="ByteDance logo" class="experience-logo">
-      <div class="experience-info">
-          <strong>ByteDance Seed</strong><br>
-          Seed-Application-AI-Search Intern
-      </div>
+    <img src="{{ '/images/bytedance.png' | relative_url }}" alt="ByteDance logo" class="experience-logo" width="60" height="60">
+    <div><strong>ByteDance Seed</strong><br>Seed-Application-AI-Search Intern</div>
   </div>
-
   <div class="experience-card">
-      <img src="images/minimax.png" alt="MiniMax logo" class="experience-logo">
-      <div class="experience-info">
-          <strong>MiniMax</strong><br>
-          General Model Post-Training Intern
-      </div>
-  </div>
-
-</div>
-
-
-{% assign homepage_publications = site.publications | sort: "date" | reverse %}
-
-{% include publication-list.html publications=homepage_publications %}
-
-Projects
---------
-<div class="project-card">
-  <div style="display: flex; align-items: center; padding: 10px;">
-    <img src="images/openmanus.png" alt="OpenManus" class="project-logo">
-    <div>
-        <strong>OpenManus' Contributor</strong><br>
-        Contributed to OpenManus, an open-source general-purpose agent framework. The project has garnered <strong>55k+ GitHub stars</strong>.<br>
-        <a href="https://github.com/mannaandpoem/OpenManus"><em>[GitHub ⭐ 55k]</em></a>
-    </div>
+    <img src="{{ '/images/minimax.png' | relative_url }}" alt="MiniMax logo" class="experience-logo" width="60" height="60">
+    <div><strong>MiniMax</strong><br>General Model Post-Training Intern</div>
   </div>
 </div>
 
-Awards
---------
+### Awards
+
 - **Outstanding Winner + COMAP Scholarship**, MCM 2024 (Rank 4 / 18,525 teams, $10,000)
 - **National Scholarship**, Renmin University of China, 2024–2025
 - **National Scholarship**, Renmin University of China, 2023–2024
+
+## News
+{: #news .home-section tabindex="-1" }
+
+<ul class="news-list">
+  <li><time datetime="2026-11">Nov 2026</time><span>New paper: <a href="https://arxiv.org/abs/2611.01560" target="_blank" rel="noopener noreferrer">Democratizing Robot-Use Agents: A Unified Harness with Open Models</a>.</span></li>
+  <li><time datetime="2026-04">Apr 2026</time><span>New paper: <a href="https://arxiv.org/abs/2604.08690" target="_blank" rel="noopener noreferrer">Skip-Connected Policy Optimization for Implicit Advantage</a>.</span></li>
+  <li><time datetime="2026-03-12">Mar 2026</time><span>Gave a <a href="https://event.baai.ac.cn/activities/1014" target="_blank" rel="noopener noreferrer">BAAI TALK on DLLM-Searcher</a> and parallel reasoning–action for efficient search agents.</span></li>
+</ul>
+
+## Publication
+{: #publication .home-section tabindex="-1" }
+
+{% assign homepage_publications = site.publications | sort: "date" | reverse %}
+{% include publication-list.html publications=homepage_publications hide_title=true %}
+
+## Talks
+{: #talks .home-section tabindex="-1" }
+
+{% assign homepage_talks = site.talks | sort: "date" | reverse %}
+{% for talk in homepage_talks %}
+<article class="talk-card">
+  <p class="talk-card__meta"><time datetime="{{ talk.date | date: '%Y-%m-%d' }}">{{ talk.date | date: '%b %d, %Y' }}</time> · {{ talk.venue }}</p>
+  <h3 class="talk-card__title"><a href="{{ talk.event_url }}" target="_blank" rel="noopener noreferrer">{{ talk.title }}</a></h3>
+  <p>{{ talk.subtitle }}</p>
+  <p>{{ talk.description }}</p>
+  <a class="publication-card__link" href="{{ talk.event_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-play" aria-hidden="true"></i>Event &amp; Recording</a>
+</article>
+{% endfor %}
+
+## Projects
+{: #projects .home-section tabindex="-1" }
+
+<article class="project-card">
+  <a class="project-mark" href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer" aria-label="Robots’ Last Exam website">RLE<span>Robots’ Last Exam</span></a>
+  <div class="project-card__content">
+    <h3><a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">Robots’ Last Exam</a></h3>
+    <p>Realistic challenges for physical intelligence, with interactive environments and long-horizon tasks grounded in real workplace procedures.</p>
+    <a class="publication-card__link" href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer"><i class="fas fa-link" aria-hidden="true"></i>Website</a>
+  </div>
+</article>
+
+<article class="project-card">
+  <a href="https://github.com/mannaandpoem/OpenManus" target="_blank" rel="noopener noreferrer" aria-label="OpenManus on GitHub"><img src="{{ '/images/openmanus.png' | relative_url }}" alt="OpenManus logo" class="project-logo" width="110" height="78" loading="lazy"></a>
+  <div class="project-card__content">
+    <h3><a href="https://github.com/mannaandpoem/OpenManus" target="_blank" rel="noopener noreferrer">OpenManus · Contributor</a></h3>
+    <p>Contributed to OpenManus, an open-source general-purpose agent framework.</p>
+    <a class="publication-card__link" href="https://github.com/mannaandpoem/OpenManus" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+  </div>
+</article>

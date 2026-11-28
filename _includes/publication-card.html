@@ -5,13 +5,15 @@
 {% assign title = publication.title | markdownify | remove: "<p>" | remove: "</p>" %}
 {% assign highlighted_authors = publication.authors | replace: "Jiahao Zhao", '<strong class="publication-card__author-highlight" style="color: var(--global-text-color) !important; font-weight: 700;">Jiahao Zhao</strong>' | replace: "jiahao zhao", '<strong class="publication-card__author-highlight" style="color: var(--global-text-color) !important; font-weight: 700;">jiahao zhao</strong>' %}
 {% assign arxiv_url = publication.arxiv | default: publication.paperurl %}
+{% assign publication_url = arxiv_url | default: publication.github %}
 
 <article class="publication-card">
-  <a class="publication-card__image" href="{{ base_path }}{{ publication.url }}" aria-label="{{ publication.title | escape }}">
+  <a class="publication-card__image" href="{{ publication_url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ publication.title | escape }}">
     {% if image %}
       <img
         src="{% if image contains '://' %}{{ image }}{% else %}{{ image | prepend: '/images/' | prepend: base_path }}{% endif %}"
         alt="{{ publication.image_alt | default: publication.title | escape }}"
+        loading="lazy"
       >
     {% else %}
       <span class="publication-card__image-placeholder">Image</span>
@@ -19,12 +21,12 @@
   </a>
 
   <div class="publication-card__content">
-    <h2 class="publication-card__title">
+    <h3 class="publication-card__title">
       {% if publication.label %}
         <span class="publication-card__label" style="color: #5b8dd9 !important; font-weight: 700;">[{{ publication.label }}]</span>
       {% endif %}
-      <span class="publication-card__title-text" style="color: var(--global-text-color) !important;">{{ title }}</span>
-    </h2>
+      <a class="publication-card__title-text" href="{{ publication_url }}" target="_blank" rel="noopener noreferrer">{{ title }}</a>
+    </h3>
 
     {% if publication.authors %}
       <p class="publication-card__authors">{{ highlighted_authors }}</p>

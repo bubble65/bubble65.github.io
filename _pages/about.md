@@ -1,5 +1,6 @@
 ---
 permalink: /
+title: false
 author_profile: true
 homepage: true
 redirect_from:

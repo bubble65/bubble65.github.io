@@ -8,20 +8,26 @@ redirect_from:
   - /about.html
 ---
 
-## <i class="fas fa-fw fa-user home-section__icon" aria-hidden="true"></i> Information
-{: #information .home-section tabindex="-1" }
+## <i class="fas fa-fw fa-user home-section__icon" aria-hidden="true"></i> About Me
+{: #about-me .home-section tabindex="-1" }
 
-I am **Jiahao Zhao**. I received my bachelor’s degree from the [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), **Renmin University of China**, where I studied from **2022 to 2026**. I began my **Ph.D. studies at the same school in 2026** and expect to graduate in **2031**. I work at the [IIR Lab](https://ruc-iir-lab.github.io/), advised by [Prof. Jun Xu](https://ruc-iir-lab.github.io/team/junxu_en). My senior labmate [Zhongxiang Sun](https://jeryi-sun.github.io/) has been patiently guiding my research. My research interests span **Information Retrieval** and **LLM Post-Training**.
+I am **Jiahao Zhao**.
+
+- **Undergraduate, 2022–2026** — [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), **Renmin University of China**.
+- **Ph.D. student, 2026–present** — Gaoling School of Artificial Intelligence, Renmin University of China. **Expected graduation: 2031**.
+{: .education-list }
+
+I work at the [IIR Lab](https://ruc-iir-lab.github.io/), advised by [Prof. Jun Xu](https://ruc-iir-lab.github.io/team/junxu_en). My senior labmate [Zhongxiang Sun](https://jeryi-sun.github.io/) has been patiently guiding my research. My research interests span **Information Retrieval** and **LLM Post-Training**.
 {: .home-intro }
 
-<p class="home-contact"><span>Email</span><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+<p class="home-contact"><span>Feel free to contact me:</span><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
 
 ## <i class="fas fa-fw fa-newspaper home-section__icon" aria-hidden="true"></i> News
 {: #news .home-section tabindex="-1" }
 
 <ul class="news-list">
-  <li><time datetime="2026-11-28">Nov 28, 2026</time><span>We released <a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">Robots’ Last Exam</a>: realistic challenges for physical intelligence.</span></li>
-  <li><time datetime="2026-10-19">Oct 19, 2026</time><span><a href="https://www.minimax.io/blog/minimax-m31f" target="_blank" rel="noopener noreferrer">MiniMax M3.1 Flash</a> was released. I contributed RL for business-simulation tasks, including YC-Bench and CEO-Bench, as well as Toolathlon SFT data.</span></li>
+  <li><time datetime="2026-11-28">Nov 28, 2026</time><span>We released <a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">Robots’ Last Exam</a>. I was responsible for building its evaluation infrastructure.</span></li>
+  <li><time datetime="2026-10-19">Oct 19, 2026</time><span><a href="https://www.minimax.io/blog/minimax-m31f" target="_blank" rel="noopener noreferrer">MiniMax M3.1 Flash</a> was released. I contributed an RL-trained expert targeting business-simulation benchmarks such as YC-Bench and CEO-Bench, along with Toolathlon SFT data.</span></li>
   <li><time datetime="2026-07-01">Jul 1, 2026</time><span>I graduated from Renmin University of China with my bachelor’s degree!</span></li>
   <li><time datetime="2026-04-03">Apr 3, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2602.07035" target="_blank" rel="noopener noreferrer">DLLM-Searcher</a> was accepted to <strong>SIGIR 2026</strong>.</span></li>
 </ul>
@@ -89,3 +95,11 @@ I am **Jiahao Zhao**. I received my bachelor’s degree from the [Gaoling School
     <a class="publication-card__link" href="https://github.com/mannaandpoem/OpenManus" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
   </div>
 </article>
+
+## <i class="fas fa-fw fa-user-group home-section__icon" aria-hidden="true"></i> Some of My Good Friends
+{: #friends .home-section tabindex="-1" }
+
+<ul class="friends-list">
+  <li><a href="https://jedward225.github.io/#news" target="_blank" rel="noopener noreferrer">Jiajun Liu</a></li>
+  <li><a href="https://qixucen.github.io/" target="_blank" rel="noopener noreferrer">Fengwei Teng</a></li>
+</ul>

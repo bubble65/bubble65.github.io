@@ -34,8 +34,16 @@ html[data-theme="dark"] body.homepage {
     text-align: center;
   }
 
-  #information {
+  #about-me {
     margin-top: 0;
+  }
+
+  .education-list {
+    padding-left: 1.4em;
+
+    li {
+      margin-bottom: 0.5em;
+    }
   }
 
   .home-contact {
@@ -186,6 +194,18 @@ html[data-theme="dark"] body.homepage {
     width: 110px;
     height: auto;
     border-radius: 8px;
+  }
+
+  .friends-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    padding: 0;
+    list-style: none;
+
+    li {
+      margin: 0;
+    }
   }
 
   @media (max-width: 600px) {

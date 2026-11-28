@@ -1,7 +1,7 @@
 # All navigation stays on the homepage.
 main:
-  - title: "Information"
-    url: /#information
+  - title: "About Me"
+    url: /#about-me
   - title: "News"
     url: /#news
   - title: "Publication"

@@ -1,5 +1,17 @@
 // Keep section navigation usable with a fixed masthead and the mobile menu.
 (() => {
+  const newsList = document.querySelector('#news-list');
+  const newsToggle = document.querySelector('.news-toggle');
+  if (newsList && newsToggle && newsList.querySelector('.news-list__older')) {
+    newsToggle.addEventListener('click', () => {
+      const expanded = newsToggle.getAttribute('aria-expanded') !== 'true';
+      newsList.classList.toggle('is-expanded', expanded);
+      newsToggle.setAttribute('aria-expanded', String(expanded));
+      newsToggle.textContent = expanded ? 'Show less' : 'Show more';
+    });
+    newsToggle.hidden = false;
+  }
+
   const masthead = document.querySelector('.masthead');
   const nav = document.querySelector('#site-nav');
   if (!masthead || !nav) return;

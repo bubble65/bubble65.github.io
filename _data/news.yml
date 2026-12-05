@@ -1,7 +1,7 @@
 - date: "2026-12-03"
   text: >-
     <a href="https://www.minimax.io/blog/m4" target="_blank" rel="noopener noreferrer">MiniMax M4</a> was released!
-    I contributed a <strong>long-horizon business-simulation RL expert (1 of 28)</strong>, helping M4 achieve <strong>SOTA among Chinese models on YC-Bench</strong>.
+    I contributed a long-horizon business-simulation RL expert (1 of 28), helping M4 achieve <strong>SOTA</strong> among Chinese models on YC-Bench.
     I also contributed to data synthesis for Terminal-Bench-Science.
     I was responsible for writing the CoWork RL section of the <a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener noreferrer">technical report</a>.
 - date: "2026-11-28"
@@ -17,4 +17,4 @@
     I graduated from Renmin University of China with my bachelor’s degree!
 - date: "2026-04-03"
   text: >-
-    Our paper <a href="https://arxiv.org/abs/2602.07035" target="_blank" rel="noopener noreferrer">DLLM-Searcher</a> was accepted to <strong>SIGIR 2026</strong>.
+    Our paper <a href="https://arxiv.org/abs/2602.07035" target="_blank" rel="noopener noreferrer">DLLM-Searcher</a> was accepted to SIGIR 2026.

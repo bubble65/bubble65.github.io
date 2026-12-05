@@ -13,13 +13,13 @@ redirect_from:
 ## <i class="fas fa-fw fa-user home-section__icon" aria-hidden="true"></i> About Me
 {: #about-me .home-section tabindex="-1" }
 
-I am **Jiahao Zhao**.
+I am Jiahao Zhao.
 
-- **Undergraduate, 2022–2026** — [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), **Renmin University of China**.
-- **Ph.D. student, 2026–present** — Gaoling School of Artificial Intelligence, Renmin University of China. **Expected graduation: 2031**.
+- Undergraduate, 2022–2026 — [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), Renmin University of China.
+- Ph.D. student, 2026–present — Gaoling School of Artificial Intelligence, Renmin University of China. Expected graduation: 2031.
 {: .education-list }
 
-I work at the [IIR Lab](https://ruc-iir-lab.github.io/), advised by [Prof. Jun Xu](https://ruc-iir-lab.github.io/team/junxu_en). My senior labmate [Zhongxiang Sun](https://jeryi-sun.github.io/) has been patiently guiding my research. My research interests span **Information Retrieval** and **LLM Post-Training**.
+I work at the [IIR Lab](https://ruc-iir-lab.github.io/), advised by [Prof. Jun Xu](https://ruc-iir-lab.github.io/team/junxu_en). My senior labmate [Zhongxiang Sun](https://jeryi-sun.github.io/) has been patiently guiding my research. My research interests span Information Retrieval and LLM Post-Training.
 {: .home-intro }
 
 <p class="home-contact"><span>Feel free to contact me:</span><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
@@ -28,21 +28,14 @@ I work at the [IIR Lab](https://ruc-iir-lab.github.io/), advised by [Prof. Jun X
 {: #news .home-section tabindex="-1" }
 
 {% assign news_entries = site.data.news | sort: "date" | reverse %}
-<ul class="news-list">
-  {% for entry in news_entries limit: 4 %}
-  <li><time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%b %-d, %Y' }}</time><span>{{ entry.text }}</span></li>
+<ul class="news-list" id="news-list">
+  {% for entry in news_entries %}
+  <li{% if forloop.index > 4 %} class="news-list__older"{% endif %}><time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%b %-d, %Y' }}</time><span>{{ entry.text }}</span></li>
   {% endfor %}
 </ul>
 
 {% if news_entries.size > 4 %}
-<details class="news-archive">
-  <summary><span class="news-archive__more">Show more</span><span class="news-archive__less">Show less</span></summary>
-  <ul class="news-list">
-    {% for entry in news_entries offset: 4 %}
-    <li><time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%b %-d, %Y' }}</time><span>{{ entry.text }}</span></li>
-    {% endfor %}
-  </ul>
-</details>
+<button class="news-toggle" type="button" aria-controls="news-list" aria-expanded="false" hidden>Show more</button>
 {% endif %}
 
 ## <i class="fas fa-fw fa-file-lines home-section__icon" aria-hidden="true"></i> Publication
@@ -57,22 +50,23 @@ I work at the [IIR Lab](https://ruc-iir-lab.github.io/), advised by [Prof. Jun X
 <div class="experience-container">
   <div class="experience-card">
     <img src="{{ '/images/bytedance.png' | relative_url }}" alt="ByteDance logo" class="experience-logo" width="60" height="60">
-    <div><strong>ByteDance Seed</strong><br>Seed-Application-AI-Search Intern</div>
+    <div><span class="experience-name">ByteDance Seed</span><br>Seed-Application-AI-Search Intern</div>
   </div>
   <div class="experience-card">
     <img src="{{ '/images/minimax.png' | relative_url }}" alt="MiniMax logo" class="experience-logo" width="60" height="60">
-    <div><strong>MiniMax</strong><br>General Model Post-Training Intern</div>
+    <div><span class="experience-name">MiniMax</span><br>General Model Post-Training Intern</div>
   </div>
 </div>
 
 ## <i class="fas fa-fw fa-trophy home-section__icon" aria-hidden="true"></i> Awards
 {: #awards .home-section tabindex="-1" }
 
-- **Sa Shixuan Elite Scholarship — Special Prize**, Renmin University of China, 2026 (**¥20,000**)
-- **Micro Trading Scholarship — Special Prize**, Renmin University of China, 2026 (**¥10,000**)
-- **Outstanding Winner + COMAP Scholarship**, MCM 2024 (Rank 4 / 18,525 teams, $10,000)
-- **National Scholarship**, Renmin University of China, 2024–2025 (**¥10,000**)
-- **National Scholarship**, Renmin University of China, 2023–2024 (**¥10,000**)
+- Sa Shixuan Elite Scholarship — Special Prize, Renmin University of China, 2026 (**¥20,000**)
+- Micro Trading Scholarship — Special Prize, Renmin University of China, 2026 (**¥10,000**)
+- Outstanding Winner + COMAP Scholarship, MCM 2024 (Rank 4 / 18,525 teams, **$10,000**)
+- National Scholarship, Renmin University of China, 2024–2025 (**¥10,000**)
+- National Scholarship, Renmin University of China, 2023–2024 (**¥10,000**)
+{: .awards-list }
 
 ## <i class="fas fa-fw fa-microphone home-section__icon" aria-hidden="true"></i> Talks
 {: #talks .home-section tabindex="-1" }

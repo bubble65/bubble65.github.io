@@ -4,7 +4,7 @@
 {% assign image = publication.image | default: publication.header.teaser %}
 {% assign title = publication.title | markdownify | remove: "<p>" | remove: "</p>" %}
 {% assign display_authors = publication.display_authors | default: publication.authors %}
-{% assign highlighted_authors = display_authors | replace: "Jiahao Zhao", '<strong class="publication-card__author-highlight">Jiahao Zhao</strong>' | replace: "jiahao zhao", '<strong class="publication-card__author-highlight">jiahao zhao</strong>' %}
+{% assign highlighted_authors = display_authors | replace: "Jiahao Zhao", '<span class="publication-card__author-highlight">Jiahao Zhao</span>' | replace: "jiahao zhao", '<span class="publication-card__author-highlight">jiahao zhao</span>' %}
 {% assign arxiv_url = publication.arxiv | default: publication.paperurl %}
 {% assign publication_url = arxiv_url | default: publication.github %}
 

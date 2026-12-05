@@ -1,6 +1,8 @@
 ---
 permalink: /
 title: false
+seo_title: "Jiahao Zhao | Renmin University of China"
+last_modified_at: 2026-12-05
 author_profile: true
 homepage: true
 redirect_from:

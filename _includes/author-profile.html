@@ -5,12 +5,12 @@
   {% assign author = site.author %}
 {% endif %}
 
-<div itemscope itemtype="https://schema.org/Person">
+<div itemscope itemtype="https://schema.org/Person" itemid="{{ '/' | absolute_url }}#person">
   <div class="author__avatar">
-    <img src="{% if author.avatar contains '://' %}{{ author.avatar }}{% else %}{{ base_path }}/images/{{ author.avatar }}{% endif %}" alt="{{ author.name | escape }}" fetchpriority="high">
+    <img itemprop="image" src="{% if author.avatar contains '://' %}{{ author.avatar }}{% else %}{{ base_path }}/images/{{ author.avatar }}{% endif %}" alt="{{ author.name | escape }}" fetchpriority="high">
   </div>
   <div class="author__content">
-    <h3 class="author__name">{{ author.name }}</h3>
+    {% if page.homepage %}<h1 class="author__name" itemprop="name">{{ author.name }}</h1>{% else %}<h3 class="author__name" itemprop="name">{{ author.name }}</h3>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
   <div class="author__urls-wrapper">

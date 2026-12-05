@@ -1,0 +1,41 @@
+{% assign profile_home_url = '/' | prepend: seo_url %}
+{% assign profile_person_id = profile_home_url | append: '#person' %}
+{% assign profile_website_id = profile_home_url | append: '#website' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": {{ profile_website_id | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "url": {{ profile_home_url | jsonify }},
+      "inLanguage": {{ site.locale | jsonify }},
+      "publisher": { "@id": {{ profile_person_id | jsonify }} }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": {{ profile_home_url | append: '#profile' | jsonify }},
+      "name": {{ seo_title | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "description": {{ seo_description | jsonify }},
+      "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},
+      "isPartOf": { "@id": {{ profile_website_id | jsonify }} },
+      "mainEntity": { "@id": {{ profile_person_id | jsonify }} }
+    },
+    {
+      "@type": "Person",
+      "@id": {{ profile_person_id | jsonify }},
+      "name": {{ site.author.name | jsonify }},
+      "url": {{ profile_home_url | jsonify }},
+      "image": {{ site.author.avatar | prepend: '/images/' | prepend: seo_url | jsonify }},
+      "jobTitle": {{ site.author.job_title | jsonify }},
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": {{ site.author.affiliation | jsonify }}
+      },
+      "sameAs": {{ site.social.links | jsonify }}
+    }
+  ]
+}
+</script>

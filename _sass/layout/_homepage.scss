@@ -34,6 +34,10 @@ html[data-theme="dark"] body.homepage {
     text-align: center;
   }
 
+  .home-section:focus:not(:focus-visible) {
+    outline: none;
+  }
+
   #about-me {
     margin-top: 0;
   }
@@ -112,6 +116,50 @@ html[data-theme="dark"] body.homepage {
 
   .publication-card__title {
     margin-top: 0;
+  }
+
+  .news-archive {
+    summary {
+      display: inline-block;
+      padding: 4px 12px;
+      border: 1px solid #7e9fcf;
+      border-radius: 6px;
+      color: #5b8dd9;
+      font-size: 0.93em;
+      list-style: none;
+      cursor: pointer;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+
+      &:hover {
+        background: rgba(91, 141, 217, 0.08);
+      }
+
+      &:focus-visible {
+        outline: 2px solid #5b8dd9;
+        outline-offset: 3px;
+      }
+    }
+
+    .news-list {
+      margin-top: 12px;
+    }
+
+    .news-archive__less {
+      display: none;
+    }
+
+    &[open] {
+      .news-archive__more {
+        display: none;
+      }
+
+      .news-archive__less {
+        display: inline;
+      }
+    }
   }
 
   .publication-card__authors {

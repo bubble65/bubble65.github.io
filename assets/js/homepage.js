@@ -44,7 +44,8 @@
       toggle.setAttribute('aria-expanded', 'false');
       const hash = new URL(link.href).hash;
       if (window.location.hash !== hash) window.history.pushState(null, '', hash);
-      section.focus({ preventScroll: true });
+      // Pointer navigation should not leave a focus ring around the heading.
+      if (event.detail === 0) section.focus({ preventScroll: true });
       section.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
     }, true);
   });

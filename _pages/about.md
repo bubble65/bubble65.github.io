@@ -27,13 +27,23 @@ I work at the [IIR Lab](https://ruc-iir-lab.github.io/), advised by [Prof. Jun X
 ## <i class="fas fa-fw fa-newspaper home-section__icon" aria-hidden="true"></i> News
 {: #news .home-section tabindex="-1" }
 
+{% assign news_entries = site.data.news | sort: "date" | reverse %}
 <ul class="news-list">
-  <li><time datetime="2026-12-03">Dec 3, 2026</time><span><a href="https://www.minimax.io/blog/m4" target="_blank" rel="noopener noreferrer">MiniMax M4</a> was released! I contributed a <strong>long-horizon business-simulation RL expert (1 of 28)</strong>, helping M4 achieve <strong>SOTA among Chinese models on YC-Bench</strong>. I also contributed to data synthesis for Terminal-Bench-Science. I was responsible for writing the CoWork RL section of the <a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener noreferrer">technical report</a>.</span></li>
-  <li><time datetime="2026-11-28">Nov 28, 2026</time><span>We released <a href="https://robots-last-exam.com/" target="_blank" rel="noopener noreferrer">Robots’ Last Exam</a>. I was responsible for building its evaluation infrastructure.</span></li>
-  <li><time datetime="2026-10-19">Oct 19, 2026</time><span><a href="https://www.minimax.io/blog/minimax-m31f" target="_blank" rel="noopener noreferrer">MiniMax M3.1 Flash</a> was released. I contributed an RL-trained expert targeting business-simulation benchmarks such as YC-Bench and CEO-Bench, along with Toolathlon SFT data.</span></li>
-  <li><time datetime="2026-07-01">Jul 1, 2026</time><span>I graduated from Renmin University of China with my bachelor’s degree!</span></li>
-  <li><time datetime="2026-04-03">Apr 3, 2026</time><span>Our paper <a href="https://arxiv.org/abs/2602.07035" target="_blank" rel="noopener noreferrer">DLLM-Searcher</a> was accepted to <strong>SIGIR 2026</strong>.</span></li>
+  {% for entry in news_entries limit: 4 %}
+  <li><time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%b %-d, %Y' }}</time><span>{{ entry.text }}</span></li>
+  {% endfor %}
 </ul>
+
+{% if news_entries.size > 4 %}
+<details class="news-archive">
+  <summary><span class="news-archive__more">Show more</span><span class="news-archive__less">Show less</span></summary>
+  <ul class="news-list">
+    {% for entry in news_entries offset: 4 %}
+    <li><time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%b %-d, %Y' }}</time><span>{{ entry.text }}</span></li>
+    {% endfor %}
+  </ul>
+</details>
+{% endif %}
 
 ## <i class="fas fa-fw fa-file-lines home-section__icon" aria-hidden="true"></i> Publication
 {: #publication .home-section tabindex="-1" }
